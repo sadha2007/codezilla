@@ -1,0 +1,57 @@
+//leap year
+import java.util.Scanner;
+class programs
+{
+static Scanner sc=new Scanner(system.in);
+public static void main(String[] args)
+{
+System. out.println("Enter year");
+int year=sc.nextInt();
+if(year%400==0||year%100&&year%4==0)
+System.out.println("leap year");
+else
+System.out.println("not a leap year");
+}
+}
+
+
+//reverse a word
+import java. Util.*
+class Reversethearray
+{
+public static void main(string[] args)
+{
+String a[]={"saravanan", "sadha", "vara"};
+System.out.println(Arrays.tostring(a));
+String l=0,r=a.length-1;
+while(l<r)
+{
+String temp=a[1];
+a[l]=a[r];
+a[r]=temp;
+l++;
+r++
+}
+System.out.println(Arrays.toString(a));
+}
+}
+
+
+
+//sum of n numbers
+import java.util.*;
+class SumEasy {
+static Scanner sc = new Scanner(System.in);
+  public static void main(String[] args) {
+    System. out.print("Enter how many numbers: ");
+    int n = sc.nextInt();
+    int sum = 0;
+    System. out.println("Enter the numbers:");
+    for(int i = 1; i <= n; i++) {
+      int num = sc.nextInt();
+      sum = sum + num;
+    }
+    System.out.println("Sum = " + sum);
+  }
+}
+
